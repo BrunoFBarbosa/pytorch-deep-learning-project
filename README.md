@@ -2,21 +2,21 @@
 
 Project created to experiment with PyTorch and Deep Learning concepts applied to computer vision on a multi-class classification problem.
 
-This project builds a Convolutional Neural Network (CNN) model based on the [TinyVGG](https://poloclub.github.io/cnn-explainer/) architucture.
+This project builds a Convolutional Neural Network (CNN) model based on the [TinyVGG](https://poloclub.github.io/cnn-explainer/) architecture.
 
 ![TinyVGG Model From CNN Explainer's Website](./images/cnn_image.png)
 *TinyVGG Model From CNN Explainer's Website*
 
-The model is trained using the [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) dataset and should be able to classify 10 different types of images: Airplane, Automobile, Bird, Cat, Deer, Dog, Frog, Horse, Ship and Truck.
+The model is trained using the [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) dataset and is capable of classifying 10 different types of images: Airplane, Automobile, Bird, Cat, Deer, Dog, Frog, Horse, Ship, and Truck.
 
 ![CIFAR-10 Dataset](./images/cifar_example.png)
 *Examples of images from the CIFAR-10 Dataset*
 
 # Model's Accuracy
 
-The model was trained for 30 epochs using a learing rate of `0.01` and [data augmentation](https://docs.pytorch.org/vision/main/transforms.html#auto-augmentation). It achieved about 61.14% accuracy on the test data:
+The model was trained for 30 epochs using a learning rate of `0.01` and [data augmentation](https://docs.pytorch.org/vision/main/transforms.html#auto-augmentation). It achieved about 61.14% accuracy on the test data:
 
-![Model's accucary after training](./images/training_data.png)
+![Model's accuracy after training](./images/training_data.png)
 *Accuracy of 61.14% on Epoch 30*
 
 ![Model's training curves](./images/training_curves.png)
@@ -30,7 +30,7 @@ The model was trained for 30 epochs using a learing rate of `0.01` and [data aug
 
 This project uses PyTorch version 2.6.0+cu126 running on a Windows 11 CUDA-capable system
 
-In order to install PyTorch, please refer to the official documentation for your system [here](https://pytorch.org/get-started/locally/)
+To install PyTorch, please refer to the official documentation for your system [here](https://pytorch.org/get-started/locally/)
 
 ### Additional Libraries
 
@@ -60,7 +60,7 @@ Using the following command will start the model's training
 python train.py 
 ```
 
-It will download the CIFAR-10 dataset in `/data` folder, in case it is not present, and start the training based on the hyperparameters set in `train.py`.
+It will download the CIFAR-10 dataset in the `/data` folder, in case it is not present, and start the training based on the hyperparameters set in `train.py`.
 
 To experiment with different values, simply change them in the file:
 
