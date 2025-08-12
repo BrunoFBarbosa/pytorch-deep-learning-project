@@ -39,7 +39,7 @@ loaded_model = model.to(device)
 
 class_names = ['airplane', 'automobile', 'bird', 'cat', 'deer', 'dog', 'frog', 'horse', 'ship', 'truck']
 
-image_paths = [f for f in glob.glob("./validation/*.jpg")]
+image_paths = [f for f in glob.glob("./validation/*")]
 images = [load_image(img) for img in image_paths]
 
 loaded_model.eval()
